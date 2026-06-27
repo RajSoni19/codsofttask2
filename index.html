@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn web development from scratch with our beginner-friendly HTML and CSS course. Master the fundamentals and build stunning websites.">
+    <title>WebDev Mastery | Learn HTML & CSS</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-code"></i> DevMastery
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#curriculum">Curriculum</a></li>
+            </ul>
+            <a href="#enroll" class="btn-primary">Enroll Now</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="badge">New Course Available</span>
+                <h1>Master Web Development <br><span class="text-gradient">From Scratch</span></h1>
+                <p>A landing page is an ideal web development project for beginners. It requires basic knowledge of HTML and CSS. Unleash your creativity and design impressive pages.</p>
+                <div class="hero-actions">
+                    <a href="#enroll" class="btn-primary btn-large">Start Learning</a>
+                    <a href="#demo" class="btn-secondary btn-large"><i class="fa-solid fa-play"></i> View Demo</a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <img src="./assets/hero_illustration.jpg" alt="Web Development 3D Illustration" class="hero-image">
+                <div class="glow-effect"></div>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <div class="section-header">
+                <h2>Why Choose <span class="text-gradient">DevMastery</span></h2>
+                <p>Learn to create columns, divide sections, arrange items, and build responsive layouts with ease.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-brands fa-html5"></i></div>
+                    <h3>Semantic HTML</h3>
+                    <p>Build accessible and well-structured web pages using modern HTML5 tags and semantic architecture.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-brands fa-css3-alt"></i></div>
+                    <h3>Advanced CSS</h3>
+                    <p>Master padding, alignments, Flexbox, and CSS Grid to create stunning, responsive layouts.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h3>Creative Design</h3>
+                    <p>Unleash your creativity with color palettes, glassmorphism, and beautiful typography.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta" id="enroll">
+            <div class="cta-card">
+                <h2>Ready to Build Impressive Pages?</h2>
+                <p>Join thousands of students and start your journey in web development today. No prior experience required.</p>
+                <form class="cta-form" id="enroll-form">
+                    <input type="email" placeholder="Enter your email address" required class="form-input">
+                    <button type="submit" class="btn-primary">Get Access</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <i class="fa-solid fa-code"></i> DevMastery
+                </div>
+                <p>Empowering the next generation of web developers with high-quality, accessible education.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#curriculum">Curriculum</a></li>
+                </ul>
+            </div>
+            <div class="footer-socials">
+                <h4>Connect</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-discord"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 DevMastery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
